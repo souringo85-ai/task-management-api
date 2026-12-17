@@ -24,7 +24,8 @@ Organization / Team / Userの階層構造を持ち、組織でのタスクを管
 
 ```bash
 # リポジトリをクローン
-git clone 
+git clone https://github.com/souringo85-ai/task-management-api.git
+cd task-management-api
 
 # 仮想環境を作成・有効化
 python -m venv venv
